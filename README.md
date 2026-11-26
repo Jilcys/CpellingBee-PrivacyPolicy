@@ -1,7 +1,8 @@
 # Cpell Forever — site
 
-The public site for the Android game **Cpell Forever**: a landing page and the
-privacy policy that Google Play requires at a publicly reachable URL.
+The public site for the Android game **Cpell Forever**: a landing page, the
+privacy policy, and the terms of service that Google Play requires at publicly
+reachable URLs.
 
 This repository is public purely so GitHub Pages can serve it. The game's source
 lives in a separate private repository.
@@ -12,6 +13,7 @@ file.
 
 - <https://jilcys.github.io/CpellingBee-PrivacyPolicy/>
 - <https://jilcys.github.io/CpellingBee-PrivacyPolicy/privacy-policy.html>
+- <https://jilcys.github.io/CpellingBee-PrivacyPolicy/terms-of-service.html>
 
 ## Serving it
 
